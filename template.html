@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IM Glow Beauty | Unhas, Sobrancelhas e Pestanas na Maia e Boavista, Porto</title>
+<meta name="description" content="IM Glow Beauty da Ines: unhas de gel, gelinho, verniz gel, design de sobrancelhas com henna e pestanas. Maia ELO'R terça a quinta, Boavista MJF Porto segunda, sexta e sábado. Marcações por WhatsApp.">
+<link rel="canonical" href="https://im-glow-beauty.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="IM Glow Beauty | Unhas, Sobrancelhas e Pestanas">
+<meta property="og:description" content="Realce a sua beleza natural. Maia e Boavista, Porto. Marcações por WhatsApp.">
+<meta property="og:url" content="https://im-glow-beauty.vercel.app/">
+<meta name="theme-color" content="#2b141d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232b141d'/%3E%3Ctext x='32' y='42' font-family='Georgia' font-size='26' fill='%23e9c46a' text-anchor='middle'%3EIM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BeautySalon","name":"IM Glow Beauty","description":"Unhas, sobrancelhas e pestanas na Maia e na Boavista, Porto.","telephone":"+351912917214","sameAs":["https://www.instagram.com/im_glowbeauty/"],"address":[{"@type":"PostalAddress","streetAddress":"Rua Conselheiro Luís Magalhães 1152","addressLocality":"Maia","addressCountry":"PT"},{"@type":"PostalAddress","streetAddress":"Travessa das Condominhas 106","addressLocality":"Porto","addressCountry":"PT"}]}
+</script>
+<style>
+:root{--ink:#2b141d;--ink2:#431c2b;--cream:#fff7f1;--cream2:#fbeadd;--rose:#e8a2b4;--rose2:#c65d7c;--deep:#9d3b57;--gold:#c9a227;--gold2:#e9c46a;--glass:rgba(255,247,241,.72);--line:rgba(157,59,87,.18)}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden;line-height:1.6}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--rose);color:var(--ink)}
+#loader{position:fixed;inset:0;z-index:200;background:var(--ink);display:flex;flex-direction:column;gap:18px;align-items:center;justify-content:center;transition:opacity .8s ease,visibility .8s}
+#loader.done{opacity:0;visibility:hidden}
+#loader .ring{width:110px;height:110px;border-radius:50%;border:1px solid rgba(233,196,106,.35);display:flex;align-items:center;justify-content:center;position:relative;animation:pulse 1.6s ease-in-out infinite}
+#loader .ring:before{content:"";position:absolute;inset:-8px;border-radius:50%;border:1px dashed rgba(232,162,180,.5);animation:spin 7s linear infinite}
+#loader .ring span{font-family:Fraunces,serif;font-size:34px;color:var(--gold2);letter-spacing:2px}
+#loader p{color:#f3d9c8;letter-spacing:4px;font-size:11px;text-transform:uppercase}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--rose2),var(--gold2));z-index:150}
+nav{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:100;width:min(1180px,calc(100% - 24px));display:flex;align-items:center;justify-content:space-between;padding:10px 14px 10px 20px;border-radius:18px;background:rgba(43,20,29,.8);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border:1px solid rgba(255,247,241,.18);color:var(--cream);box-shadow:0 18px 50px rgba(43,20,29,.35)}
+.logo{font-family:Fraunces,serif;font-size:20px;letter-spacing:1px}.logo b{color:var(--gold2);font-weight:600}
+.logo small{display:block;font-family:Manrope;font-size:9px;letter-spacing:4px;text-transform:uppercase;color:var(--rose)}
+.navlinks{display:none;gap:26px;font-size:13px;font-weight:600;letter-spacing:1px}
+.navlinks a{opacity:.85;transition:.3s}.navlinks a:hover{opacity:1;color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:14px;font-weight:800;font-size:15px;letter-spacing:.3px;transition:transform .35s cubic-bezier(.2,1.4,.3,1),box-shadow .35s;position:relative;overflow:hidden;border:0;cursor:pointer}
+.btn-gold{background:linear-gradient(120deg,var(--gold2),var(--gold) 55%,#a9841d);color:#2b1d05;box-shadow:0 14px 34px rgba(201,162,39,.4)}
+.btn-rose{background:linear-gradient(120deg,var(--rose),var(--rose2));color:#fff;box-shadow:0 14px 34px rgba(198,93,124,.45)}
+.btn-ghost{background:rgba(255,247,241,.12);color:var(--cream);border:1px solid rgba(255,247,241,.4);backdrop-filter:blur(8px)}
+.btn:hover{transform:translateY(-3px) scale(1.02)}
+.btn:after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .7s}
+.btn:hover:after{left:130%}
+nav .btn{padding:10px 18px;font-size:13px}
+.hero{position:relative;min-height:100svh;background:radial-gradient(900px 600px at 85% -10%,rgba(232,162,180,.5),transparent 60%),radial-gradient(700px 500px at -10% 90%,rgba(201,162,39,.28),transparent 60%),linear-gradient(160deg,#381826 0%,var(--ink) 55%,#1d0d14 100%);color:var(--cream);overflow:hidden;display:flex;align-items:center;padding:130px 0 90px}
+#dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;animation:drift 14s ease-in-out infinite alternate}
+.blob1{width:420px;height:420px;background:#c65d7c;top:-140px;right:-80px}
+.blob2{width:340px;height:340px;background:#c9a227;bottom:-160px;left:-60px;animation-delay:-6s;opacity:.32}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(-50px,60px) scale(1.15)}}
+.wrap{width:min(1180px,calc(100% - 40px));margin:0 auto;position:relative;z-index:2}
+.hero-grid{display:grid;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;border:1px solid rgba(233,196,106,.45);background:rgba(233,196,106,.1);color:var(--gold2);font-size:11px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--gold2);animation:pulse 1.8s infinite}
+h1{font-family:Fraunces,serif;font-weight:400;font-size:clamp(44px,9vw,92px);line-height:1.02;margin:26px 0 22px;letter-spacing:-.5px}
+h1 em{font-style:italic;background:linear-gradient(95deg,var(--rose),var(--gold2) 60%,var(--rose));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:200% 0}}
+.hero p.lead{font-size:clamp(16px,2.4vw,20px);color:#f0d8ce;max-width:540px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin:34px 0 30px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:12px;background:rgba(255,247,241,.09);border:1px solid rgba(255,247,241,.16);font-size:13px;font-weight:700;backdrop-filter:blur(8px)}
+.chip b{color:var(--gold2)}
+.hero-art{position:relative;height:560px;perspective:1200px}
+.arch{position:absolute;overflow:hidden;border-radius:220px 220px 26px 26px;border:1px solid rgba(233,196,106,.5);box-shadow:0 40px 90px rgba(0,0,0,.5);transform-style:preserve-3d;transition:transform .5s ease}
+.arch img{width:100%;height:100%;object-fit:cover;animation:breathe 9s ease-in-out infinite alternate}
+@keyframes breathe{from{transform:scale(1)}to{transform:scale(1.09)}}
+.arch-main{width:72%;height:100%;left:6%;top:0;z-index:2}
+.arch-side{width:44%;height:62%;right:0;bottom:4%;z-index:3;border-radius:160px 160px 22px 22px}
+.arch-back{width:40%;height:52%;right:6%;top:-2%;z-index:1;opacity:.85;border-radius:150px 150px 20px 20px}
+.float-card{position:absolute;z-index:5;background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.65);border-radius:18px;padding:14px 18px;color:var(--ink);box-shadow:0 24px 50px rgba(0,0,0,.35);animation:floaty 6s ease-in-out infinite}
+.float-card small{display:block;font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--deep);font-weight:800}
+.float-card strong{font-family:Fraunces,serif;font-size:19px;font-weight:600}
+.fc1{left:-4%;bottom:16%}
+.fc2{right:-2%;top:34%;animation-delay:-3s}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-14px) rotate(1deg)}}
+.badge-rot{position:absolute;z-index:6;left:-26px;top:6%;width:118px;height:118px;animation:spin 16s linear infinite}
+.badge-rot text{font-size:10.5px;letter-spacing:3.5px;fill:var(--gold2);font-weight:800;text-transform:uppercase}
+.badge-core{position:absolute;z-index:6;left:6px;top:calc(6% + 32px);width:54px;height:54px;border-radius:50%;background:linear-gradient(140deg,var(--rose),var(--deep));display:flex;align-items:center;justify-content:center;font-family:Fraunces,serif;color:#fff;font-size:19px;box-shadow:0 16px 36px rgba(157,59,87,.55)}
+.marquee{background:var(--ink);color:var(--cream);overflow:hidden;padding:18px 0;border-top:1px solid rgba(233,196,106,.3);border-bottom:1px solid rgba(233,196,106,.3)}
+.marquee-track{display:flex;gap:0;width:max-content;animation:marq 26s linear infinite}
+.marquee span{font-family:Fraunces,serif;font-style:italic;font-size:22px;padding:0 26px;white-space:nowrap}
+.marquee b{color:var(--gold2);font-style:normal}
+@keyframes marq{to{transform:translateX(-50%)}}
+section{padding:110px 0;position:relative}
+.sec-head{max-width:720px;margin-bottom:56px}
+.sec-head .eyebrow{border-color:var(--line);background:#fff;color:var(--deep)}
+h2{font-family:Fraunces,serif;font-weight:400;font-size:clamp(34px,6vw,58px);line-height:1.08;margin:20px 0 16px}
+h2 em{font-style:italic;color:var(--deep)}
+.sec-head p{color:#6d4a55;font-size:17px}
+.reveal{opacity:0;transform:translateY(46px);transition:opacity .9s cubic-bezier(.2,.8,.3,1),transform .9s cubic-bezier(.2,.8,.3,1)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+.services{background:linear-gradient(180deg,var(--cream),#fdf0e4)}
+.svc-grid{display:grid;gap:24px}
+.svc{position:relative;border-radius:28px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 24px 60px rgba(157,59,87,.13);transform-style:preserve-3d;transition:transform .45s ease,box-shadow .45s}
+.svc:hover{box-shadow:0 38px 80px rgba(157,59,87,.25)}
+.svc .ph{height:330px;overflow:hidden;position:relative}
+.svc .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.3,1)}
+.svc:hover .ph img{transform:scale(1.1) rotate(1deg)}
+.svc .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(43,20,29,.55))}
+.svc .price{position:absolute;z-index:2;right:16px;top:16px;background:var(--glass);backdrop-filter:blur(10px);border-radius:14px;padding:8px 14px;font-weight:800;color:var(--deep);border:1px solid rgba(255,255,255,.7)}
+.svc .price small{display:block;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#8a5a68}
+.svc .body{padding:26px 26px 30px;position:relative}
+.svc h3{font-family:Fraunces,serif;font-weight:600;font-size:27px;margin-bottom:8px}
+.svc p{color:#6d4a55;font-size:15px}
+.svc .tags{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+.svc .tags span{font-size:12px;font-weight:700;padding:6px 11px;border-radius:9px;background:var(--cream2);color:var(--deep);border:1px solid var(--line)}
+.svc .go{display:inline-flex;align-items:center;gap:8px;font-weight:800;color:var(--deep);font-size:15px}
+.svc .go i{width:34px;height:34px;border-radius:50%;background:linear-gradient(140deg,var(--rose),var(--deep));color:#fff;display:flex;align-items:center;justify-content:center;font-style:normal;transition:transform .4s}
+.svc:hover .go i{transform:translateX(6px) rotate(-8deg)}
+.menu-list{margin-top:26px;background:var(--ink);color:var(--cream);border-radius:28px;padding:38px 30px;position:relative;overflow:hidden}
+.menu-list:before{content:"";position:absolute;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(232,162,180,.4),transparent 65%);top:-180px;right:-100px}
+.menu-list h3{font-family:Fraunces,serif;font-weight:500;font-size:28px;margin-bottom:22px;position:relative}
+.menu-cols{display:grid;gap:8px 40px;position:relative}
+.menu-cols div{display:flex;justify-content:space-between;gap:16px;padding:11px 2px;border-bottom:1px dashed rgba(255,247,241,.18);font-size:15px}
+.menu-cols b{color:var(--gold2);white-space:nowrap;font-weight:700}
+.builder{background:linear-gradient(165deg,#381826,var(--ink) 60%,#1d0d14);color:var(--cream);overflow:hidden}
+.builder .sec-head p{color:#e8cabd}
+.builder h2 em{color:var(--rose)}
+.panel{background:rgba(255,247,241,.07);border:1px solid rgba(255,247,241,.16);border-radius:30px;padding:34px 26px;backdrop-filter:blur(14px);box-shadow:0 40px 90px rgba(0,0,0,.4)}
+.step-label{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold2);font-weight:800;margin:26px 0 14px}
+.step-label:first-child{margin-top:0}
+.pick{display:flex;flex-wrap:wrap;gap:10px}
+.pick button{padding:13px 20px;border-radius:14px;border:1px solid rgba(255,247,241,.3);background:rgba(255,247,241,.06);color:var(--cream);font-family:Manrope;font-weight:700;font-size:15px;cursor:pointer;transition:.3s}
+.pick button:hover{transform:translateY(-2px);border-color:var(--rose)}
+.pick button.on{background:linear-gradient(120deg,var(--rose),var(--rose2));border-color:transparent;color:#fff;box-shadow:0 12px 30px rgba(198,93,124,.5)}
+.pick button small{display:block;font-size:11px;font-weight:600;opacity:.85}
+.summary{margin-top:30px;background:rgba(0,0,0,.28);border:1px dashed rgba(233,196,106,.5);border-radius:18px;padding:20px 22px;font-size:16px}
+.summary b{color:var(--gold2)}
+.gallery{background:var(--cream)}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.gal figure{border-radius:22px;overflow:hidden;position:relative;cursor:pointer;box-shadow:0 18px 44px rgba(157,59,87,.16)}
+.gal img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5;transition:transform 1s cubic-bezier(.2,.8,.3,1)}
+.gal figure:hover img{transform:scale(1.09)}
+.gal figcaption{position:absolute;left:12px;bottom:12px;background:var(--glass);backdrop-filter:blur(8px);padding:6px 13px;border-radius:10px;font-size:12px;font-weight:800;color:var(--deep);opacity:0;transform:translateY(8px);transition:.4s}
+.gal figure:hover figcaption{opacity:1;transform:none}
+.gal .tall img{aspect-ratio:4/6.4}
+.places{background:linear-gradient(180deg,#fdf0e4,var(--cream))}
+.place-grid{display:grid;gap:24px}
+.place{border-radius:30px;padding:38px 30px;position:relative;overflow:hidden;color:var(--cream);min-height:380px;display:flex;flex-direction:column;justify-content:flex-end}
+.place img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.8,.3,1)}
+.place:hover img.bg{transform:scale(1.08)}
+.place:after{content:"";position:absolute;inset:0;background:linear-gradient(185deg,rgba(43,20,29,.05) 30%,rgba(43,20,29,.88) 82%)}
+.place>*{position:relative;z-index:2}
+.place .days{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.place .days span{background:rgba(255,247,241,.16);border:1px solid rgba(255,247,241,.35);backdrop-filter:blur(8px);padding:7px 13px;border-radius:10px;font-size:13px;font-weight:800}
+.place h3{font-family:Fraunces,serif;font-size:36px;font-weight:500;line-height:1.1}
+.place p{color:#f0d8ce;margin:8px 0 22px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:20px;margin-bottom:14px;overflow:hidden;box-shadow:0 14px 36px rgba(157,59,87,.08)}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:22px 24px;font-family:Manrope;font-size:17px;font-weight:800;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq-q i{font-style:normal;width:34px;height:34px;flex:none;border-radius:50%;background:var(--cream2);color:var(--deep);display:flex;align-items:center;justify-content:center;transition:transform .45s}
+.faq-item.open .faq-q i{transform:rotate(45deg);background:linear-gradient(140deg,var(--rose),var(--deep));color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .55s cubic-bezier(.2,.8,.3,1)}
+.faq-a p{padding:0 24px 24px;color:#6d4a55}
+.final{background:radial-gradient(800px 500px at 50% -10%,rgba(232,162,180,.45),transparent 60%),linear-gradient(165deg,#381826,var(--ink));color:var(--cream);text-align:center;overflow:hidden}
+.final h2{font-size:clamp(38px,7vw,68px)}
+.final h2 em{color:var(--rose)}
+.final p{color:#f0d8ce;max-width:560px;margin:0 auto 36px;font-size:17px}
+footer{background:#180a10;color:#c9a7b2;padding:44px 0 110px;font-size:14px}
+.foot{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}
+footer .logo{color:var(--cream)}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:120;display:flex;align-items:center;gap:11px;background:linear-gradient(120deg,#25d366,#128c4b);color:#fff;font-weight:800;padding:15px 22px;border-radius:18px;box-shadow:0 20px 46px rgba(18,140,75,.5);animation:floaty 5s ease-in-out infinite}
+.wa-float svg{width:24px;height:24px;fill:#fff}
+#lightbox{position:fixed;inset:0;z-index:180;background:rgba(24,10,16,.93);backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center;padding:24px}
+#lightbox.open{display:flex}
+#lightbox img{max-height:86svh;border-radius:22px;box-shadow:0 40px 100px rgba(0,0,0,.6);animation:zoom .45s cubic-bezier(.2,1.2,.3,1)}
+@keyframes zoom{from{transform:scale(.86);opacity:0}to{transform:scale(1);opacity:1}}
+#lightbox button{position:absolute;top:20px;right:20px;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,247,241,.4);background:rgba(255,247,241,.1);color:#fff;font-size:20px;cursor:pointer}
+@media(min-width:760px){.navlinks{display:flex}.svc-grid{grid-template-columns:repeat(2,1fr)}.gal{grid-template-columns:repeat(4,1fr)}.place-grid{grid-template-columns:1fr 1fr}.menu-cols{grid-template-columns:1fr 1fr}.panel{padding:44px}}
+@media(min-width:1020px){.hero-grid{grid-template-columns:1.05fr .95fr}.svc-grid{grid-template-columns:repeat(3,1fr)}.hero-art{height:640px}}
+@media(max-width:640px){section{padding:80px 0}.hero{padding:104px 0 64px}h1{font-size:42px;margin:18px 0 14px}.hero p.lead{font-size:15.5px}.hero-cta{margin:24px 0 20px}.hero-grid{gap:36px}.hero-art{height:440px}.fc1{left:0}.badge-rot{left:-8px;width:96px;height:96px}.badge-core{left:13px;top:calc(6% + 21px)}.wa-float span{display:none}.wa-float{padding:16px;border-radius:50%}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body>
+<div id="loader"><div class="ring"><span>IM</span></div><p>IM Glow Beauty</p></div>
+<div id="progress"></div>
+<nav>
+  <a class="logo" href="#topo"><b>IM</b> Glow Beauty<small>Maia · Boavista Porto</small></a>
+  <div class="navlinks"><a href="#servicos">Serviços</a><a href="#trabalhos">Trabalhos</a><a href="#locais">Locais</a><a href="#marcar">Marcar</a></div>
+  <a class="btn btn-gold" href="https://wa.me/351912917214?text=Ol%C3%A1%20Ines!%20Quero%20marcar%20na%20IM%20Glow%20Beauty.%20Pode%20dizer-me%20a%20disponibilidade%3F" target="_blank" rel="noopener">Marcar agora</a>
+</nav>
+
+<header class="hero" id="topo">
+  <div class="blob blob1"></div><div class="blob blob2"></div>
+  <canvas id="dust"></canvas>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><i></i> Unhas · Sobrancelhas · Pestanas</span>
+      <h1>Realce a sua <em>beleza natural</em>, lindas.</h1>
+      <p class="lead">Sou a Ines, da IM Glow Beauty. Unhas de gel, gelinho, design de sobrancelhas e pestanas com acabamento cuidado, na Maia e na Boavista, Porto.</p>
+      <div class="hero-cta">
+        <a class="btn btn-rose" href="#marcar">Montar a minha marcação</a>
+        <a class="btn btn-ghost" href="#trabalhos">Ver trabalhos reais</a>
+      </div>
+      <div class="hero-meta">
+        <span class="chip"><b>Maia ELO'R</b> terça a quinta</span>
+        <span class="chip"><b>Boavista MJF</b> segunda, sexta e sábado</span>
+        <span class="chip">Marcações por <b>WhatsApp</b></span>
+      </div>
+    </div>
+    <div class="hero-art" id="heroArt">
+      <svg class="badge-rot" viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#circ">IM Glow Beauty · Maia · Porto · </textPath></text></svg>
+      <div class="badge-core">IM</div>
+      <div class="arch arch-back"><img src="{{img:unhas-cromadas-perola}}" alt="Unhas cromadas efeito pérola feitas na IM Glow Beauty"></div>
+      <div class="arch arch-main"><img src="{{img:unhas-bordeaux-amendoa}}" alt="Unhas amêndoa bordeaux brilhantes feitas pela Ines" fetchpriority="high"></div>
+      <div class="arch arch-side"><img src="{{img:pestanas-e-sobrancelha-olho-aberto}}" alt="Pestanas e sobrancelha desenhada na IM Glow Beauty"></div>
+      <div class="float-card fc1"><small>Verniz gel</small><strong>desde 17 €</strong></div>
+      <div class="float-card fc2"><small>Design de sobrancelhas</small><strong>desde 9 €</strong></div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marq"></div></div>
+
+<section class="services" id="servicos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Serviços</span>
+      <h2>Feito à sua medida, <em>do clássico ao glow</em></h2>
+      <p>Do vermelho clássico à francesa delicada, do design de sobrancelhas às pestanas efeito brasileiro. Escolha, toque e marque direto no WhatsApp.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc reveal tilt">
+        <div class="ph"><img src="{{img:unhas-vermelhas-classicas}}" alt="Unhas vermelhas clássicas brilhantes"><div class="price"><small>desde</small>17 €</div></div>
+        <div class="body"><h3>Verniz Gel</h3><p>Cor intensa e brilho que dura, com preparação cuidada da unha natural.</p>
+        <div class="tags"><span>Cerca de 1h</span><span>Mãos e pés</span></div>
+        <a class="go" href="https://wa.me/351912917214?text=Ol%C3%A1%20Ines!%20Quero%20marcar%20verniz%20gel.%20Qual%20a%20disponibilidade%3F" target="_blank" rel="noopener">Marcar verniz gel <i>→</i></a></div>
+      </article>
+      <article class="svc reveal d1 tilt">
+        <div class="ph"><img src="{{img:unhas-francesa-natural}}" alt="Unhas francesas naturais delicadas"><div class="price"><small>desde</small>32 €</div></div>
+        <div class="body"><h3>Gel e Alongamento</h3><p>Gelinho, banho de gel, fibra de gel e extensão nos tamanhos S, M e L, com manutenção.</p>
+        <div class="tags"><span>Extensão M desde 32 €</span><span>Manutenção 1h30</span></div>
+        <a class="go" href="https://wa.me/351912917214?text=Ol%C3%A1%20Ines!%20Quero%20marcar%20unhas%20de%20gel.%20Qual%20a%20disponibilidade%3F" target="_blank" rel="noopener">Marcar gel <i>→</i></a></div>
+      </article>
+      <article class="svc reveal d2 tilt">
+        <div class="ph"><img src="{{img:sobrancelhas-design-rosto}}" alt="Design de sobrancelhas feito na IM Glow Beauty"><div class="price"><small>desde</small>9 €</div></div>
+        <div class="body"><h3>Sobrancelhas</h3><p>Design pensado para o seu rosto, com opção de henna para mais definição.</p>
+        <div class="tags"><span>Design desde 9 €</span><span>Design + henna</span></div>
+        <a class="go" href="https://wa.me/351912917214?text=Ol%C3%A1%20Ines!%20Quero%20marcar%20design%20de%20sobrancelhas.%20Qual%20a%20disponibilidade%3F" target="_blank" rel="noopener">Marcar sobrancelhas <i>→</i></a></div>
+      </article>
+      <article class="svc reveal tilt">
+        <div class="ph"><img src="{{img:pestanas-olho-fechado}}" alt="Extensão de pestanas olho fechado"></div>
+        <div class="body"><h3>Pestanas</h3><p>Efeito clássico, rímel/molhado, egípcio e brasileiro, com aplicação e manutenção.</p>
+        <div class="tags"><span>Aplicação e manutenção</span><span>Olhar marcante</span></div>
+        <a class="go" href="https://wa.me/351912917214?text=Ol%C3%A1%20Ines!%20Quero%20marcar%20pestanas.%20Qual%20a%20disponibilidade%3F" target="_blank" rel="noopener">Marcar pestanas <i>→</i></a></div>
+      </article>
+      <article class="svc reveal d1 tilt">
+        <div class="ph"><img src="{{img:pedicure-vermelha-pes}}" alt="Pedicure spa com verniz vermelho"><div class="price"><small>desde</small>25 €</div></div>
+        <div class="body"><h3>Pedicure Spa</h3><p>Cuidado completo dos pés com verniz normal ou gel, para sair leve e bonita.</p>
+        <div class="tags"><span>Com verniz gel desde 25 €</span><span>Verniz gel pés</span></div>
+        <a class="go" href="https://wa.me/351912917214?text=Ol%C3%A1%20Ines!%20Quero%20marcar%20pedicure%20spa.%20Qual%20a%20disponibilidade%3F" target="_blank" rel="noopener">Marcar pedicure <i>→</i></a></div>
+      </article>
+      <article class="svc reveal d2 tilt">
+        <div class="ph"><img src="{{img:unhas-rosa-claro-duas-maos}}" alt="Unhas rosa claro delicadas nas duas mãos"></div>
+        <div class="body"><h3>Manicure e Mais</h3><p>Manicure simples, reconstrução de unha, mudança de cor, maquilhagem e depilação a cera do buço.</p>
+        <div class="tags"><span>Manicure 35 min</span><span>Maquilhagem</span></div>
+        <a class="go" href="https://wa.me/351912917214?text=Ol%C3%A1%20Ines!%20Quero%20marcar%20manicure.%20Qual%20a%20disponibilidade%3F" target="_blank" rel="noopener">Marcar manicure <i>→</i></a></div>
+      </article>
+    </div>
+    <div class="menu-list reveal">
+      <h3>Também encontra aqui</h3>
+      <div class="menu-cols">
+        <div><span>Gelinho e banho de gel</span><b>perguntar</b></div>
+        <div><span>Manutenção de gel S, M e L</span><b>1h30</b></div>
+        <div><span>Extensão de gel S e M</span><b>2h</b></div>
+        <div><span>Extensão de gel L</span><b>2h30</b></div>
+        <div><span>Fibra de gel</span><b>1h</b></div>
+        <div><span>Remoção de gel</span><b>perguntar</b></div>
+        <div><span>Design de sobrancelhas + henna</span><b>1h</b></div>
+        <div><span>Pestanas efeito brasileiro</span><b>aplicação</b></div>
+        <div><span>Maquilhagem</span><b>30 min a 1h</b></div>
+        <div><span>Depilação a cera, buço</span><b>5 min</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="builder" id="marcar">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Marcação em segundos</span>
+      <h2>Monte o seu momento <em>glow</em></h2>
+      <p>Escolha o serviço, o local e o dia que lhe dá mais jeito. No fim, a mensagem chega pronta ao WhatsApp da Ines.</p>
+    </div>
+    <div class="panel reveal">
+      <p class="step-label">1 · O que quer fazer?</p>
+      <div class="pick" id="pickSvc">
+        <button class="on" data-v="verniz gel">Verniz gel<small>desde 17 €</small></button>
+        <button data-v="unhas de gel / alongamento">Gel e alongamento<small>extensão M desde 32 €</small></button>
+        <button data-v="design de sobrancelhas">Sobrancelhas<small>desde 9 €</small></button>
+        <button data-v="pestanas">Pestanas<small>clássico a brasileiro</small></button>
+        <button data-v="pedicure spa">Pedicure spa<small>desde 25 €</small></button>
+        <button data-v="manicure">Manicure<small>35 min</small></button>
+      </div>
+      <p class="step-label">2 · Onde prefere?</p>
+      <div class="pick" id="pickPlace">
+        <button class="on" data-v="na Maia, Instituto ELO'R" data-days="terça, quarta ou quinta">Maia · ELO'R<small>terça a quinta</small></button>
+        <button data-v="na Boavista, MJF Porto" data-days="segunda, sexta ou sábado">Boavista · MJF Porto<small>segunda, sexta e sábado</small></button>
+      </div>
+      <p class="step-label">3 · Que dia lhe dá jeito?</p>
+      <div class="pick" id="pickDay"></div>
+      <div class="summary" id="summary"></div>
+      <div style="margin-top:26px"><a class="btn btn-gold" id="sendWa" href="#" target="_blank" rel="noopener">Enviar marcação no WhatsApp</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="trabalhos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Trabalhos reais</span>
+      <h2>O glow que já <em>saiu daqui</em></h2>
+      <p>Fotografias reais de trabalhos da IM Glow Beauty. Toque numa imagem para ver de perto e imagine a sua próxima cor.</p>
+    </div>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+
+<section class="places" id="locais">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Dois espaços</span>
+      <h2>Perto de si, <em>na Maia e no Porto</em></h2>
+      <p>A Ines atende em dois espaços parceiros, em dias diferentes da semana. Escolha o que fica mais perto de si.</p>
+    </div>
+    <div class="place-grid">
+      <article class="place reveal">
+        <img class="bg" src="{{img:unhas-rosa-choque-amendoa}}" alt="Unhas rosa choque amêndoa">
+        <div class="days"><span>Terça</span><span>Quarta</span><span>Quinta</span></div>
+        <h3>Maia · Instituto ELO'R</h3>
+        <p>Rua Conselheiro Luís Magalhães 1152, Maia, perto do Mira Maia.</p>
+        <div><a class="btn btn-gold" href="https://wa.me/351912917214?text=Ol%C3%A1%20Ines!%20Quero%20marcar%20na%20Maia%2C%20Instituto%20ELO%27R.%20Qual%20a%20disponibilidade%20de%20ter%C3%A7a%20a%20quinta%3F" target="_blank" rel="noopener">Marcar na Maia</a></div>
+      </article>
+      <article class="place reveal d1">
+        <img class="bg" src="{{img:unhas-azul-petroleo-aneis}}" alt="Unhas azul petróleo com anéis">
+        <div class="days"><span>Segunda</span><span>Sexta</span><span>Sábado</span></div>
+        <h3>Boavista · MJF Porto</h3>
+        <p>Travessa das Condominhas 106, Porto, zona da Boavista.</p>
+        <div><a class="btn btn-gold" href="https://wa.me/351912917214?text=Ol%C3%A1%20Ines!%20Quero%20marcar%20na%20Boavista%2C%20MJF%20Porto.%20Qual%20a%20disponibilidade%20de%20segunda%2C%20sexta%20ou%20s%C3%A1bado%3F" target="_blank" rel="noopener">Marcar na Boavista</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="duvidas" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2>Antes de <em>marcar</em></h2>
+    </div>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap reveal">
+    <span class="eyebrow"><i></i> Agenda aberta</span>
+    <h2>Pronta para o seu<br><em>momento glow?</em></h2>
+    <p>Envie mensagem no WhatsApp, diga o serviço e o local que prefere, e a Ines confirma o melhor horário consigo.</p>
+    <a class="btn btn-rose" href="https://wa.me/351912917214?text=Ol%C3%A1%20Ines!%20Quero%20o%20meu%20momento%20glow%20na%20IM%20Glow%20Beauty.%20Pode%20dizer-me%20a%20disponibilidade%3F" target="_blank" rel="noopener">Falar com a Ines no WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <a class="logo" href="#topo"><b>IM</b> Glow Beauty<small>Unhas · Sobrancelhas · Pestanas</small></a>
+    <span>Maia ELO'R, terça a quinta · Boavista MJF Porto, segunda, sexta e sábado</span>
+    <a href="https://www.instagram.com/im_glowbeauty/" target="_blank" rel="noopener">@im_glowbeauty</a>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/351912917214?text=Ol%C3%A1%20Ines!%20Quero%20marcar%20na%20IM%20Glow%20Beauty." target="_blank" rel="noopener" aria-label="Marcar pelo WhatsApp">
+<svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4.2 29l7.6-1.8c1.3.6 2.7.9 4.2.9 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm5.9 16.9c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.2-3.9-.8-3.3-1.3-5.4-4.7-5.6-4.9-.1-.2-1.3-1.8-1.3-3.4s.8-2.4 1.1-2.7c.3-.3.7-.4.9-.4h.6c.2 0 .5-.1.7.5l1 2.3c.1.2.1.4 0 .6l-.4.6-.5.6c-.1.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.3 1.2 2.5 1.6 2.8 1.7.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.8-.1l2.2 1c.3.2.6.3.6.5.1.1.1.7-.2 1.2z"/></svg>
+<span>Marcar agora</span></a>
+
+<div id="lightbox"><button aria-label="Fechar">✕</button><img alt="Trabalho IM Glow Beauty ampliado"></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+addEventListener('load',()=>setTimeout(()=>$('#loader').classList.add('done'),450));
+setTimeout(()=>$('#loader').classList.add('done'),2600);
+addEventListener('scroll',()=>{const h=document.documentElement;$('#progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+const words=['Unhas de Gel','Gelinho','Verniz Gel','Sobrancelhas','Henna','Pestanas','Pedicure Spa','Maia','Boavista Porto'];
+$('#marq').innerHTML=(words.concat(words)).map(w=>`<span>${w} <b>✦</b></span>`).join('');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('.reveal').forEach(el=>io.observe(el));
+setTimeout(()=>$$('.reveal').forEach(el=>el.classList.add('in')),2400);
+$$('.tilt').forEach(card=>{
+  card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform=`perspective(900px) rotateY(${x*7}deg) rotateX(${-y*7}deg) translateY(-4px)`});
+  card.addEventListener('pointerleave',()=>card.style.transform='');
+});
+const art=$('#heroArt');
+if(matchMedia('(pointer:fine)').matches){art.addEventListener('pointermove',e=>{const r=art.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;$$('.arch').forEach((a,i)=>a.style.transform=`translate(${x*(10+i*8)}px,${y*(8+i*6)}px)`)});art.addEventListener('pointerleave',()=>$$('.arch').forEach(a=>a.style.transform=''))}
+const cv=$('#dust'),ctx=cv.getContext('2d');let W,H,parts=[];
+function size(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight;parts=Array.from({length:70},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.2+.6,s:Math.random()*.45+.12,o:Math.random()*.7+.25,ph:Math.random()*6.28}))}
+size();addEventListener('resize',size);
+(function tick(t){ctx.clearRect(0,0,W,H);parts.forEach(p=>{p.y-=p.s;p.x+=Math.sin(t/1400+p.ph)*.25;if(p.y<-6){p.y=H+6;p.x=Math.random()*W}const tw=.55+.45*Math.sin(t/700+p.ph);ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.29);ctx.fillStyle=`rgba(233,196,106,${p.o*tw})`;ctx.shadowColor='rgba(233,196,106,.9)';ctx.shadowBlur=8;ctx.fill()});requestAnimationFrame(tick)})(0);
+const galData={{GAL}};
+$('#gal').innerHTML=galData.map(g=>`<figure class="${g.t?'tall':''} reveal"><img loading="lazy" src="${g.src}" alt="${g.alt}"><figcaption>${g.cap}</figcaption></figure>`).join('');
+$$('#gal .reveal').forEach(el=>io.observe(el));
+const lb=$('#lightbox');
+$('#gal').addEventListener('click',e=>{const img=e.target.closest('figure')?.querySelector('img');if(img){lb.querySelector('img').src=img.src;lb.classList.add('open')}});
+lb.addEventListener('click',()=>lb.classList.remove('open'));
+const faqs=[
+['Onde atende a Ines?','Em dois espaços: na Maia, no Instituto ELO\'R, de terça a quinta, e na Boavista, no MJF Porto, à segunda, sexta e sábado.'],
+['Como faço a marcação?','Pelo WhatsApp ou por mensagem direta no Instagram @im_glowbeauty. Diga o serviço, o local e o dia que prefere, e a Ines confirma o horário consigo.'],
+['Quais são os preços?','Verniz gel desde 17 €, design de sobrancelhas desde 9 €, extensão de gel tamanho M desde 32 € e pedicure spa com verniz gel desde 25 €. Os restantes valores são confirmados na marcação, conforme o serviço.'],
+['Faz manutenção de gel e de pestanas?','Sim. Manutenção de gel nos tamanhos S, M e L e manutenção de pestanas nos efeitos clássico, rímel/molhado, egípcio e brasileiro.'],
+['Posso escolher a cor e o formato na hora?','Pode. Traga a sua ideia ou inspire-se nos trabalhos reais desta página, do vermelho clássico à francesa delicada.']];
+$('#faq').innerHTML=faqs.map(f=>`<div class="faq-item reveal"><button class="faq-q">${f[0]}<i>+</i></button><div class="faq-a"><p>${f[1]}</p></div></div>`).join('');
+$$('#faq .reveal').forEach(el=>io.observe(el));
+$$('.faq-item').forEach(item=>item.querySelector('.faq-q').addEventListener('click',()=>{const open=item.classList.contains('open');$$('.faq-item').forEach(i=>{i.classList.remove('open');i.querySelector('.faq-a').style.maxHeight=0});if(!open){item.classList.add('open');const a=item.querySelector('.faq-a');a.style.maxHeight=a.scrollHeight+'px'}}));
+let svc='verniz gel',place="na Maia, Instituto ELO'R",day='terça-feira';
+const daySets={"na Maia, Instituto ELO'R":['terça-feira','quarta-feira','quinta-feira'],"na Boavista, MJF Porto":['segunda-feira','sexta-feira','sábado']};
+function renderDays(){const days=daySets[place];if(!days.includes(day))day=days[0];$('#pickDay').innerHTML=days.map(d=>`<button class="${d===day?'on':''}" data-v="${d}">${d}</button>`).join('');$$('#pickDay button').forEach(b=>b.onclick=()=>{day=b.dataset.v;renderDays();renderSummary()})}
+function renderSummary(){$('#summary').innerHTML=`Quero <b>${svc}</b>, <b>${place}</b>, de preferência à <b>${day}</b>.`;
+const msg=`Olá Ines! Quero marcar ${svc} ${place}, de preferência à ${day}. Qual o horário disponível?`;
+$('#sendWa').href='https://wa.me/351912917214?text='+encodeURIComponent(msg)}
+function bindPick(id,set){$$(id+' button').forEach(b=>b.onclick=()=>{$$(id+' button').forEach(x=>x.classList.remove('on'));b.classList.add('on');set(b.dataset.v);renderDays();renderSummary()})}
+bindPick('#pickSvc',v=>svc=v);bindPick('#pickPlace',v=>place=v);
+renderDays();renderSummary();
+</script>
+</body>
+</html>
